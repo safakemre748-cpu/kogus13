@@ -1,0 +1,13 @@
+KOĞUŞ 13 — Multiplayer + Mobil
+
+Yerel test: Node.js 20 veya üstü yüklüyken BASLAT.bat çalıştırın ya da npm start komutunu kullanın. Tarayıcıda http://localhost:8080 adresini açın.
+
+Render: ZIP'i açın; index.html, server.js, package.json, render.yaml, BASLAT.bat ve OKU.txt dosyalarını kogus13 GitHub deponuzun ana dizinine yükleyin. Render'da yeni Web Service oluşturun. Public Git Repository üzerinden deponun adresini girin. Node, main, boş Root Directory, npm install, npm start ve Free seçin. Deploy edin. GitHub Pages sadece tek oyunculu modu çalıştırır; çevrimiçi oda için Render bağlantısı gereklidir.
+
+Oda oluşturun, altı karakterli kodu arkadaşlarınıza iletin. Arkadaşlar aynı Render adresinde Odaya Katıl seçeneğini kullanır. Oda sahibi başlatır; katılanlar Oyuna Gir düğmesine basar. En fazla dört oyuncu. Sunucu yeniden başlarsa odalar silinir.
+
+PC: WASD, fare, F fener, E etkileşim, Shift koş, C eğil, ESC menü.
+Mobil: sol joystick, sağ bölge kamera, sağ düğmeler fener/koş/eğil/etkileşim.
+
+Three.js CDN üzerinden yüklenir, internet bağlantısı gereklidir.
+Test: Node ve istemci JS sözdizimi, oda API'si, iki istemci, ortak kartlar ve yaratık verisi doğrulandı. WebGL ve fiziksel mobil cihaz testi yapılmadı.
